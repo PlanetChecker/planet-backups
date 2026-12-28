@@ -1,0 +1,294 @@
+{
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-28T20:44:34.381906+00:00",
+  "screenings": [
+    {
+      "presentationCode": "385056",
+      "availabilityRatio": 0.9412
+    },
+    {
+      "presentationCode": "385057",
+      "availabilityRatio": 0.9363
+    },
+    {
+      "presentationCode": "385058",
+      "availabilityRatio": 0.7059
+    },
+    {
+      "presentationCode": "385059",
+      "availabilityRatio": 0.6855
+    },
+    {
+      "presentationCode": "385060",
+      "availabilityRatio": 0.2823
+    },
+    {
+      "presentationCode": "385062",
+      "availabilityRatio": 0.9042
+    },
+    {
+      "presentationCode": "385063",
+      "availabilityRatio": 0.9617
+    },
+    {
+      "presentationCode": "385065",
+      "availabilityRatio": 0.485
+    },
+    {
+      "presentationCode": "385066",
+      "availabilityRatio": 0.8525
+    },
+    {
+      "presentationCode": "385073",
+      "availabilityRatio": 0.9274
+    },
+    {
+      "presentationCode": "385075",
+      "availabilityRatio": 0.967
+    },
+    {
+      "presentationCode": "385076",
+      "availabilityRatio": 0.9237
+    },
+    {
+      "presentationCode": "385077",
+      "availabilityRatio": 0.9322
+    },
+    {
+      "presentationCode": "385078",
+      "availabilityRatio": 0.2881
+    },
+    {
+      "presentationCode": "385079",
+      "availabilityRatio": 0.9068
+    },
+    {
+      "presentationCode": "385080",
+      "availabilityRatio": 0.7203
+    },
+    {
+      "presentationCode": "385081",
+      "availabilityRatio": 0.8983
+    },
+    {
+      "presentationCode": "385082",
+      "availabilityRatio": 0.6695
+    },
+    {
+      "presentationCode": "385083",
+      "availabilityRatio": 0.8898
+    },
+    {
+      "presentationCode": "385084",
+      "availabilityRatio": 0.8814
+    },
+    {
+      "presentationCode": "385085",
+      "availabilityRatio": 0.8187
+    },
+    {
+      "presentationCode": "385086",
+      "availabilityRatio": 0.6154
+    },
+    {
+      "presentationCode": "385087",
+      "availabilityRatio": 0.9835
+    },
+    {
+      "presentationCode": "385088",
+      "availabilityRatio": 0.9835
+    },
+    {
+      "presentationCode": "385089",
+      "availabilityRatio": 0.7967
+    },
+    {
+      "presentationCode": "385090",
+      "availabilityRatio": 0.8739
+    },
+    {
+      "presentationCode": "385091",
+      "availabilityRatio": 0.8739
+    },
+    {
+      "presentationCode": "385092",
+      "availabilityRatio": 0.8378
+    },
+    {
+      "presentationCode": "385093",
+      "availabilityRatio": 0.6752
+    },
+    {
+      "presentationCode": "385094",
+      "availabilityRatio": 0.7928
+    },
+    {
+      "presentationCode": "385095",
+      "availabilityRatio": 0.9317
+    },
+    {
+      "presentationCode": "385096",
+      "availabilityRatio": 0.9804
+    },
+    {
+      "presentationCode": "385097",
+      "availabilityRatio": 0.9836
+    },
+    {
+      "presentationCode": "385098",
+      "availabilityRatio": 0.8689
+    },
+    {
+      "presentationCode": "385100",
+      "availabilityRatio": 0.9815
+    },
+    {
+      "presentationCode": "385101",
+      "availabilityRatio": 0.9012
+    },
+    {
+      "presentationCode": "385102",
+      "availabilityRatio": 0.9691
+    },
+    {
+      "presentationCode": "385103",
+      "availabilityRatio": 0.9568
+    },
+    {
+      "presentationCode": "385104",
+      "availabilityRatio": 0.9673
+    },
+    {
+      "presentationCode": "385105",
+      "availabilityRatio": 0.7516
+    },
+    {
+      "presentationCode": "385106",
+      "availabilityRatio": 0.9689
+    },
+    {
+      "presentationCode": "385107",
+      "availabilityRatio": 0.6829
+    },
+    {
+      "presentationCode": "385108",
+      "availabilityRatio": 0.9512
+    },
+    {
+      "presentationCode": "385109",
+      "availabilityRatio": 0.9756
+    },
+    {
+      "presentationCode": "385110",
+      "availabilityRatio": 0.878
+    },
+    {
+      "presentationCode": "385111",
+      "availabilityRatio": 0.7561
+    },
+    {
+      "presentationCode": "385113",
+      "availabilityRatio": 0.5812
+    },
+    {
+      "presentationCode": "385114",
+      "availabilityRatio": 0.9431
+    },
+    {
+      "presentationCode": "385115",
+      "availabilityRatio": 0.9573
+    },
+    {
+      "presentationCode": "385116",
+      "availabilityRatio": 0.9402
+    },
+    {
+      "presentationCode": "385117",
+      "availabilityRatio": 0.9761
+    },
+    {
+      "presentationCode": "385120",
+      "availabilityRatio": 0.9032
+    },
+    {
+      "presentationCode": "385121",
+      "availabilityRatio": 0.954
+    },
+    {
+      "presentationCode": "385122",
+      "availabilityRatio": 0.908
+    },
+    {
+      "presentationCode": "385123",
+      "availabilityRatio": 0.977
+    },
+    {
+      "presentationCode": "385124",
+      "availabilityRatio": 0.954
+    },
+    {
+      "presentationCode": "385125",
+      "availabilityRatio": 0.931
+    },
+    {
+      "presentationCode": "385126",
+      "availabilityRatio": 0.915
+    },
+    {
+      "presentationCode": "385127",
+      "availabilityRatio": 0.585
+    },
+    {
+      "presentationCode": "385129",
+      "availabilityRatio": 0.7705
+    },
+    {
+      "presentationCode": "385130",
+      "availabilityRatio": 0.6326
+    },
+    {
+      "presentationCode": "385131",
+      "availabilityRatio": 0.8566
+    },
+    {
+      "presentationCode": "385132",
+      "availabilityRatio": 0.9407
+    },
+    {
+      "presentationCode": "385691",
+      "availabilityRatio": 0.7321
+    },
+    {
+      "presentationCode": "385695",
+      "availabilityRatio": 0.9444
+    },
+    {
+      "presentationCode": "385696",
+      "availabilityRatio": 0.6667
+    },
+    {
+      "presentationCode": "385698",
+      "availabilityRatio": 0.7593
+    },
+    {
+      "presentationCode": "385700",
+      "availabilityRatio": 0.5741
+    },
+    {
+      "presentationCode": "385701",
+      "availabilityRatio": 0.9429
+    },
+    {
+      "presentationCode": "385702",
+      "availabilityRatio": 0.7143
+    },
+    {
+      "presentationCode": "386339",
+      "availabilityRatio": 0.7321
+    },
+    {
+      "presentationCode": "386369",
+      "availabilityRatio": 0.6544
+    }
+  ]
+}
