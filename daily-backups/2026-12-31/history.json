@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-31",
+  "updatedAt": "2026-12-31T21:44:30.161419+00:00",
+  "screenings": [
+    {
+      "presentationCode": "386295",
+      "availabilityRatio": 0.9602
+    },
+    {
+      "presentationCode": "386296",
+      "availabilityRatio": 0.749
+    },
+    {
+      "presentationCode": "386297",
+      "availabilityRatio": 0.2072
+    },
+    {
+      "presentationCode": "386306",
+      "availabilityRatio": 0.8226
+    },
+    {
+      "presentationCode": "386307",
+      "availabilityRatio": 0.9363
+    },
+    {
+      "presentationCode": "389482",
+      "availabilityRatio": 0.8971
+    },
+    {
+      "presentationCode": "389483",
+      "availabilityRatio": 0.5
+    },
+    {
+      "presentationCode": "389484",
+      "availabilityRatio": 0.9815
+    },
+    {
+      "presentationCode": "389485",
+      "availabilityRatio": 0.3214
+    },
+    {
+      "presentationCode": "389486",
+      "availabilityRatio": 0.6607
+    },
+    {
+      "presentationCode": "389487",
+      "availabilityRatio": 0.3
+    },
+    {
+      "presentationCode": "389488",
+      "availabilityRatio": 1.0
+    },
+    {
+      "presentationCode": "389492",
+      "availabilityRatio": 0.7339
+    },
+    {
+      "presentationCode": "389493",
+      "availabilityRatio": 0.7581
+    },
+    {
+      "presentationCode": "389494",
+      "availabilityRatio": 0.9233
+    },
+    {
+      "presentationCode": "389495",
+      "availabilityRatio": 0.7955
+    },
+    {
+      "presentationCode": "389496",
+      "availabilityRatio": 0.86
+    },
+    {
+      "presentationCode": "389497",
+      "availabilityRatio": 0.81
+    },
+    {
+      "presentationCode": "389498",
+      "availabilityRatio": 0.4425
+    },
+    {
+      "presentationCode": "389499",
+      "availabilityRatio": 0.9489
+    },
+    {
+      "presentationCode": "389500",
+      "availabilityRatio": 0.967
+    },
+    {
+      "presentationCode": "389501",
+      "availabilityRatio": 0.7198
+    },
+    {
+      "presentationCode": "389502",
+      "availabilityRatio": 0.9815
+    },
+    {
+      "presentationCode": "389503",
+      "availabilityRatio": 0.9835
+    },
+    {
+      "presentationCode": "389504",
+      "availabilityRatio": 0.9279
+    },
+    {
+      "presentationCode": "389509",
+      "availabilityRatio": 0.8889
+    },
+    {
+      "presentationCode": "389510",
+      "availabilityRatio": 0.9508
+    },
+    {
+      "presentationCode": "389511",
+      "availabilityRatio": 0.8525
+    },
+    {
+      "presentationCode": "389512",
+      "availabilityRatio": 0.9815
+    },
+    {
+      "presentationCode": "389513",
+      "availabilityRatio": 0.9198
+    },
+    {
+      "presentationCode": "389520",
+      "availabilityRatio": 0.9576
+    },
+    {
+      "presentationCode": "389521",
+      "availabilityRatio": 0.9756
+    },
+    {
+      "presentationCode": "389522",
+      "availabilityRatio": 0.7967
+    },
+    {
+      "presentationCode": "389523",
+      "availabilityRatio": 0.8699
+    },
+    {
+      "presentationCode": "389524",
+      "availabilityRatio": 0.8479
+    },
+    {
+      "presentationCode": "389526",
+      "availabilityRatio": 0.9187
+    },
+    {
+      "presentationCode": "389528",
+      "availabilityRatio": 0.6721
+    },
+    {
+      "presentationCode": "389529",
+      "availabilityRatio": 0.9322
+    },
+    {
+      "presentationCode": "389531",
+      "availabilityRatio": 0.788
+    },
+    {
+      "presentationCode": "389532",
+      "availabilityRatio": 0.9355
+    },
+    {
+      "presentationCode": "389533",
+      "availabilityRatio": 0.9309
+    },
+    {
+      "presentationCode": "389540",
+      "availabilityRatio": 0.8293
+    },
+    {
+      "presentationCode": "389541",
+      "availabilityRatio": 0.9011
+    },
+    {
+      "presentationCode": "389542",
+      "availabilityRatio": 0.967
+    },
+    {
+      "presentationCode": "389543",
+      "availabilityRatio": 0.7542
+    },
+    {
+      "presentationCode": "389544",
+      "availabilityRatio": 0.8983
+    },
+    {
+      "presentationCode": "389545",
+      "availabilityRatio": 0.6017
+    },
+    {
+      "presentationCode": "389546",
+      "availabilityRatio": 0.8051
+    },
+    {
+      "presentationCode": "389550",
+      "availabilityRatio": 0.9576
+    },
+    {
+      "presentationCode": "389551",
+      "availabilityRatio": 0.9237
+    },
+    {
+      "presentationCode": "389552",
+      "availabilityRatio": 0.9121
+    },
+    {
+      "presentationCode": "389555",
+      "availabilityRatio": 0.8374
+    },
+    {
+      "presentationCode": "389558",
+      "availabilityRatio": 0.7724
+    },
+    {
+      "presentationCode": "389561",
+      "availabilityRatio": 0.9814
+    },
+    {
+      "presentationCode": "389562",
+      "availabilityRatio": 0.9006
+    },
+    {
+      "presentationCode": "389563",
+      "availabilityRatio": 0.7081
+    },
+    {
+      "presentationCode": "389580",
+      "availabilityRatio": 0.9444
+    },
+    {
+      "presentationCode": "389581",
+      "availabilityRatio": 0.7963
+    },
+    {
+      "presentationCode": "389582",
+      "availabilityRatio": 0.905
+    },
+    {
+      "presentationCode": "389583",
+      "availabilityRatio": 0.9744
+    },
+    {
+      "presentationCode": "389586",
+      "availabilityRatio": 0.7908
+    },
+    {
+      "presentationCode": "389587",
+      "availabilityRatio": 0.2157
+    },
+    {
+      "presentationCode": "389588",
+      "availabilityRatio": 0.4248
+    },
+    {
+      "presentationCode": "389589",
+      "availabilityRatio": 0.9195
+    },
+    {
+      "presentationCode": "389590",
+      "availabilityRatio": 0.931
+    },
+    {
+      "presentationCode": "389591",
+      "availabilityRatio": 0.8046
+    },
+    {
+      "presentationCode": "389592",
+      "availabilityRatio": 1.0
+    },
+    {
+      "presentationCode": "389610",
+      "availabilityRatio": 0.9631
+    },
+    {
+      "presentationCode": "389613",
+      "availabilityRatio": 0.9681
+    },
+    {
+      "presentationCode": "389634",
+      "availabilityRatio": 0.906
+    },
+    {
+      "presentationCode": "389635",
+      "availabilityRatio": 0.7265
+    },
+    {
+      "presentationCode": "389636",
+      "availabilityRatio": 0.6154
+    },
+    {
+      "presentationCode": "389637",
+      "availabilityRatio": 0.9402
+    },
+    {
+      "presentationCode": "389638",
+      "availabilityRatio": 0.9402
+    },
+    {
+      "presentationCode": "389639",
+      "availabilityRatio": 0.6949
+    },
+    {
+      "presentationCode": "389640",
+      "availabilityRatio": 0.9576
+    },
+    {
+      "presentationCode": "389641",
+      "availabilityRatio": 0.9407
+    },
+    {
+      "presentationCode": "389642",
+      "availabilityRatio": 0.9576
+    },
+    {
+      "presentationCode": "389643",
+      "availabilityRatio": 0.9746
+    },
+    {
+      "presentationCode": "389644",
+      "availabilityRatio": 0.9576
+    },
+    {
+      "presentationCode": "389645",
+      "availabilityRatio": 0.9835
+    },
+    {
+      "presentationCode": "389646",
+      "availabilityRatio": 0.8846
+    },
+    {
+      "presentationCode": "389647",
+      "availabilityRatio": 0.9099
+    },
+    {
+      "presentationCode": "389648",
+      "availabilityRatio": 0.7477
+    },
+    {
+      "presentationCode": "389649",
+      "availabilityRatio": 0.6757
+    },
+    {
+      "presentationCode": "389650",
+      "availabilityRatio": 0.9167
+    },
+    {
+      "presentationCode": "389651",
+      "availabilityRatio": 0.9706
+    },
+    {
+      "presentationCode": "389652",
+      "availabilityRatio": 0.3548
+    },
+    {
+      "presentationCode": "389654",
+      "availabilityRatio": 0.8519
+    },
+    {
+      "presentationCode": "389655",
+      "availabilityRatio": 0.0741
+    },
+    {
+      "presentationCode": "389656",
+      "availabilityRatio": 0.0556
+    },
+    {
+      "presentationCode": "389657",
+      "availabilityRatio": 0.8857
+    },
+    {
+      "presentationCode": "389670",
+      "availabilityRatio": 0.3519
+    }
+  ]
+}

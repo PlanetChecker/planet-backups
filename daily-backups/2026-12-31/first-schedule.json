@@ -1,0 +1,749 @@
+{
+    "date": "2026-12-31",
+    "screenings": [
+        {
+            "presentationCode": "389526",
+            "room": "1",
+            "start": "16:00",
+            "end": "18:29",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9593
+        },
+        {
+            "presentationCode": "389523",
+            "room": "1",
+            "start": "19:00",
+            "end": "21:29",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9024
+        },
+        {
+            "presentationCode": "389522",
+            "room": "1",
+            "start": "22:15",
+            "end": "00:44",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9593
+        },
+        {
+            "presentationCode": "389521",
+            "room": "2",
+            "start": "14:15",
+            "end": "16:44",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "389558",
+            "room": "2",
+            "start": "17:15",
+            "end": "19:02",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.8537
+        },
+        {
+            "presentationCode": "389540",
+            "room": "2",
+            "start": "19:30",
+            "end": "21:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "389555",
+            "room": "2",
+            "start": "22:30",
+            "end": "00:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9756
+        },
+        {
+            "presentationCode": "389561",
+            "room": "3",
+            "start": "15:30",
+            "end": "17:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9876
+        },
+        {
+            "presentationCode": "389562",
+            "room": "3",
+            "start": "18:30",
+            "end": "20:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9317
+        },
+        {
+            "presentationCode": "389563",
+            "room": "3",
+            "start": "21:30",
+            "end": "23:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.8634
+        },
+        {
+            "presentationCode": "389502",
+            "room": "4",
+            "start": "14:30",
+            "end": "16:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9815
+        },
+        {
+            "presentationCode": "389580",
+            "room": "4",
+            "start": "17:30",
+            "end": "18:50",
+            "title": "ואהבת",
+            "availabilityRatio": 0.9815
+        },
+        {
+            "presentationCode": "389513",
+            "room": "4",
+            "start": "19:20",
+            "end": "20:59",
+            "title": "סולו מאמא",
+            "availabilityRatio": 0.9691
+        },
+        {
+            "presentationCode": "389581",
+            "room": "4",
+            "start": "21:30",
+            "end": "22:50",
+            "title": "ואהבת",
+            "availabilityRatio": 0.9506
+        },
+        {
+            "presentationCode": "389512",
+            "room": "4",
+            "start": "23:20",
+            "end": "00:59",
+            "title": "סולו מאמא",
+            "availabilityRatio": 0.9815
+        },
+        {
+            "presentationCode": "389496",
+            "room": "5",
+            "start": "14:30",
+            "end": "17:00",
+            "title": "חולית: חלק שלישי",
+            "availabilityRatio": 0.94
+        },
+        {
+            "presentationCode": "389497",
+            "room": "5",
+            "start": "17:30",
+            "end": "20:00",
+            "title": "חולית: חלק שלישי",
+            "availabilityRatio": 0.87
+        },
+        {
+            "presentationCode": "389498",
+            "room": "5",
+            "start": "20:30",
+            "end": "23:00",
+            "title": "חולית: חלק שלישי",
+            "availabilityRatio": 0.6025
+        },
+        {
+            "presentationCode": "389582",
+            "room": "5",
+            "start": "23:30",
+            "end": "02:00",
+            "title": "חולית: חלק שלישי",
+            "availabilityRatio": 0.975
+        },
+        {
+            "presentationCode": "389510",
+            "room": "6",
+            "start": "16:30",
+            "end": "18:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9836
+        },
+        {
+            "presentationCode": "389528",
+            "room": "6",
+            "start": "20:00",
+            "end": "22:29",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.7951
+        },
+        {
+            "presentationCode": "389511",
+            "room": "6",
+            "start": "23:30",
+            "end": "01:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9672
+        },
+        {
+            "presentationCode": "389499",
+            "room": "7",
+            "start": "14:15",
+            "end": "16:44",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9808
+        },
+        {
+            "presentationCode": "389494",
+            "room": "7",
+            "start": "17:30",
+            "end": "19:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9457
+        },
+        {
+            "presentationCode": "389495",
+            "room": "7",
+            "start": "20:40",
+            "end": "23:09",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.8658
+        },
+        {
+            "presentationCode": "389583",
+            "room": "7",
+            "start": "23:45",
+            "end": "02:14",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9872
+        },
+        {
+            "presentationCode": "389509",
+            "room": "8",
+            "start": "15:00",
+            "end": "17:29",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9673
+        },
+        {
+            "presentationCode": "389586",
+            "room": "8",
+            "start": "18:00",
+            "end": "20:06",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.9673
+        },
+        {
+            "presentationCode": "389587",
+            "room": "8",
+            "start": "20:45",
+            "end": "22:51",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.6013
+        },
+        {
+            "presentationCode": "389588",
+            "room": "8",
+            "start": "23:30",
+            "end": "01:36",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.9542
+        },
+        {
+            "presentationCode": "389592",
+            "room": "9",
+            "start": "00:00",
+            "end": "02:26",
+            "title": "פיורד",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "389589",
+            "room": "9",
+            "start": "15:00",
+            "end": "17:26",
+            "title": "פיורד",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "389590",
+            "room": "9",
+            "start": "18:00",
+            "end": "20:26",
+            "title": "פיורד",
+            "availabilityRatio": 0.977
+        },
+        {
+            "presentationCode": "389591",
+            "room": "9",
+            "start": "21:00",
+            "end": "23:26",
+            "title": "פיורד",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "389610",
+            "room": "10",
+            "start": "00:00",
+            "end": "02:29",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9862
+        },
+        {
+            "presentationCode": "389533",
+            "room": "10",
+            "start": "14:15",
+            "end": "15:53",
+            "title": "אנגרי בירדס הסרט 3",
+            "availabilityRatio": 0.9585
+        },
+        {
+            "presentationCode": "389524",
+            "room": "10",
+            "start": "16:30",
+            "end": "18:08",
+            "title": "אנגרי בירדס הסרט 3",
+            "availabilityRatio": 0.9309
+        },
+        {
+            "presentationCode": "389532",
+            "room": "10",
+            "start": "18:45",
+            "end": "20:23",
+            "title": "אנגרי בירדס הסרט 3",
+            "availabilityRatio": 0.977
+        },
+        {
+            "presentationCode": "389531",
+            "room": "10",
+            "start": "21:00",
+            "end": "23:29",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9355
+        },
+        {
+            "presentationCode": "389613",
+            "room": "11",
+            "start": "00:00",
+            "end": "02:06",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.9841
+        },
+        {
+            "presentationCode": "386295",
+            "room": "11",
+            "start": "16:00",
+            "end": "18:06",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.9841
+        },
+        {
+            "presentationCode": "386296",
+            "room": "11",
+            "start": "18:40",
+            "end": "20:46",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.9203
+        },
+        {
+            "presentationCode": "386297",
+            "room": "11",
+            "start": "21:20",
+            "end": "23:26",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.5299
+        },
+        {
+            "presentationCode": "389638",
+            "room": "12",
+            "start": "14:00",
+            "end": "16:29",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9744
+        },
+        {
+            "presentationCode": "389634",
+            "room": "12",
+            "start": "17:00",
+            "end": "18:39",
+            "title": "אבודים בבולטימור",
+            "availabilityRatio": 0.9744
+        },
+        {
+            "presentationCode": "389635",
+            "room": "12",
+            "start": "19:15",
+            "end": "20:54",
+            "title": "אבודים בבולטימור",
+            "availabilityRatio": 0.9402
+        },
+        {
+            "presentationCode": "389636",
+            "room": "12",
+            "start": "21:30",
+            "end": "23:09",
+            "title": "אבודים בבולטימור",
+            "availabilityRatio": 0.8462
+        },
+        {
+            "presentationCode": "389637",
+            "room": "12",
+            "start": "23:45",
+            "end": "01:24",
+            "title": "אבודים בבולטימור",
+            "availabilityRatio": 0.9573
+        },
+        {
+            "presentationCode": "389551",
+            "room": "13",
+            "start": "14:30",
+            "end": "16:13",
+            "title": "הקס: עולם מכושף",
+            "availabilityRatio": 0.9576
+        },
+        {
+            "presentationCode": "389520",
+            "room": "13",
+            "start": "16:45",
+            "end": "18:23",
+            "title": "אנגרי בירדס הסרט 3",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "389543",
+            "room": "13",
+            "start": "19:00",
+            "end": "20:40",
+            "title": "גירושים: סיפור אהבה",
+            "availabilityRatio": 0.9576
+        },
+        {
+            "presentationCode": "389639",
+            "room": "13",
+            "start": "21:10",
+            "end": "22:42",
+            "title": "טורף",
+            "availabilityRatio": 0.9237
+        },
+        {
+            "presentationCode": "389529",
+            "room": "13",
+            "start": "23:10",
+            "end": "00:50",
+            "title": "גירושים: סיפור אהבה",
+            "availabilityRatio": 0.9576
+        },
+        {
+            "presentationCode": "389643",
+            "room": "14",
+            "start": "00:00",
+            "end": "01:36",
+            "title": "תהילה מאוחרת",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "389550",
+            "room": "14",
+            "start": "14:45",
+            "end": "16:32",
+            "title": "חתול תעלול: הסרט",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "389640",
+            "room": "14",
+            "start": "17:15",
+            "end": "18:51",
+            "title": "תהילה מאוחרת",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "389641",
+            "room": "14",
+            "start": "19:30",
+            "end": "21:06",
+            "title": "תהילה מאוחרת",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "389642",
+            "room": "14",
+            "start": "21:45",
+            "end": "23:21",
+            "title": "תהילה מאוחרת",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "389544",
+            "room": "15",
+            "start": "14:30",
+            "end": "16:38",
+            "title": "אני רוקי",
+            "availabilityRatio": 0.9153
+        },
+        {
+            "presentationCode": "389546",
+            "room": "15",
+            "start": "17:15",
+            "end": "20:09",
+            "title": "לראות את הכל",
+            "availabilityRatio": 0.8983
+        },
+        {
+            "presentationCode": "389545",
+            "room": "15",
+            "start": "20:40",
+            "end": "23:20",
+            "title": "משחקי הרעב: זריחה על האסיף",
+            "availabilityRatio": 0.8644
+        },
+        {
+            "presentationCode": "389644",
+            "room": "15",
+            "start": "23:50",
+            "end": "01:35",
+            "title": "פגוש את הכלה",
+            "availabilityRatio": 0.9746
+        },
+        {
+            "presentationCode": "389645",
+            "room": "16",
+            "start": "00:00",
+            "end": "02:30",
+            "title": "חולית: חלק שלישי",
+            "availabilityRatio": 0.9835
+        },
+        {
+            "presentationCode": "389542",
+            "room": "16",
+            "start": "15:00",
+            "end": "17:30",
+            "title": "חולית: חלק שלישי",
+            "availabilityRatio": 0.956
+        },
+        {
+            "presentationCode": "389552",
+            "room": "16",
+            "start": "18:00",
+            "end": "20:30",
+            "title": "חולית: חלק שלישי",
+            "availabilityRatio": 0.9615
+        },
+        {
+            "presentationCode": "389501",
+            "room": "16",
+            "start": "21:00",
+            "end": "23:30",
+            "title": "חולית: חלק שלישי",
+            "availabilityRatio": 0.8791
+        },
+        {
+            "presentationCode": "389503",
+            "room": "17",
+            "start": "00:00",
+            "end": "02:29",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9835
+        },
+        {
+            "presentationCode": "389500",
+            "room": "17",
+            "start": "14:00",
+            "end": "16:29",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9835
+        },
+        {
+            "presentationCode": "389541",
+            "room": "17",
+            "start": "17:30",
+            "end": "19:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9835
+        },
+        {
+            "presentationCode": "389646",
+            "room": "17",
+            "start": "21:00",
+            "end": "23:29",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9176
+        },
+        {
+            "presentationCode": "389504",
+            "room": "18",
+            "start": "15:15",
+            "end": "16:53",
+            "title": "אנגרי בירדס הסרט 3",
+            "availabilityRatio": 0.955
+        },
+        {
+            "presentationCode": "389647",
+            "room": "18",
+            "start": "17:30",
+            "end": "19:22",
+            "title": "הבריחה מקאבול",
+            "availabilityRatio": 0.973
+        },
+        {
+            "presentationCode": "389648",
+            "room": "18",
+            "start": "20:00",
+            "end": "21:52",
+            "title": "הבריחה מקאבול",
+            "availabilityRatio": 0.973
+        },
+        {
+            "presentationCode": "389649",
+            "room": "18",
+            "start": "22:30",
+            "end": "00:22",
+            "title": "הבריחה מקאבול",
+            "availabilityRatio": 0.9369
+        },
+        {
+            "presentationCode": "389651",
+            "room": "19",
+            "start": "15:00",
+            "end": "17:06",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.9902
+        },
+        {
+            "presentationCode": "386307",
+            "room": "19",
+            "start": "17:45",
+            "end": "19:51",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.9706
+        },
+        {
+            "presentationCode": "389482",
+            "room": "19",
+            "start": "20:30",
+            "end": "22:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9412
+        },
+        {
+            "presentationCode": "389650",
+            "room": "19",
+            "start": "23:30",
+            "end": "01:36",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.9608
+        },
+        {
+            "presentationCode": "386306",
+            "room": "20",
+            "start": "14:00",
+            "end": "16:06",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.8468
+        },
+        {
+            "presentationCode": "389492",
+            "room": "20",
+            "start": "16:45",
+            "end": "19:14",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.871
+        },
+        {
+            "presentationCode": "389652",
+            "room": "20",
+            "start": "19:45",
+            "end": "21:51",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.6935
+        },
+        {
+            "presentationCode": "389493",
+            "room": "20",
+            "start": "22:30",
+            "end": "00:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9194
+        },
+        {
+            "presentationCode": "389670",
+            "room": "21",
+            "start": "00:00",
+            "end": "02:06",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "389484",
+            "room": "21",
+            "start": "17:45",
+            "end": "20:15",
+            "title": "חולית: חלק שלישי",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "389483",
+            "room": "21",
+            "start": "21:00",
+            "end": "23:30",
+            "title": "חולית: חלק שלישי",
+            "availabilityRatio": 0.7593
+        },
+        {
+            "presentationCode": "389654",
+            "room": "22",
+            "start": "17:00",
+            "end": "19:06",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.8889
+        },
+        {
+            "presentationCode": "389655",
+            "room": "22",
+            "start": "20:00",
+            "end": "22:06",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.1111
+        },
+        {
+            "presentationCode": "389656",
+            "room": "22",
+            "start": "23:15",
+            "end": "01:21",
+            "title": "ג׳ומנג׳י: הבריחה הגדולה",
+            "availabilityRatio": 0.2963
+        },
+        {
+            "presentationCode": "389488",
+            "room": "23",
+            "start": "17:15",
+            "end": "19:44",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 1.0
+        },
+        {
+            "presentationCode": "389487",
+            "room": "23",
+            "start": "20:45",
+            "end": "23:14",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.4857
+        },
+        {
+            "presentationCode": "389657",
+            "room": "23",
+            "start": "23:50",
+            "end": "02:19",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.9714
+        },
+        {
+            "presentationCode": "389486",
+            "room": "24",
+            "start": "18:15",
+            "end": "20:44",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.875
+        },
+        {
+            "presentationCode": "389485",
+            "room": "24",
+            "start": "21:30",
+            "end": "23:59",
+            "title": "הנוקמים: עלייתו של ד\"ר דום",
+            "availabilityRatio": 0.3929
+        }
+    ]
+}
